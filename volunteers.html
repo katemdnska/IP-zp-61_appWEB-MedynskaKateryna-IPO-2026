@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волонтери | VolunteerHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Бічне меню -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>VolunteerHub</h2>
+            </div>
+            <p class="sidebar-label">РОБОЧИЙ ПРОСТІР</p>
+
+            <nav class="sidebar-nav">
+                <a href="index.html">Головна</a>
+                <a href="volunteers.html" class="active">Волонтери</a>
+                <a href="#">Заходи</a>
+                <a href="#">Завдання</a>
+                <a href="#">Склад</a>
+                <a href="#">Звіти</a>
+                <a href="#">Профіль</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="description.html">Опис системи</a>
+                <a href="#">Перегляд ролей</a>
+                <a href="#">Вийти</a>
+            </div>
+
+        </aside>
+
+        <!-- Основна частина -->
+        <main class="main-content">
+
+            <!-- Заголовок сторінки -->
+            <header class="volunteers-header">
+                <a href="index.html" class="back-link">← До головної</a>
+                <h1>Волонтери</h1>
+            </header>
+
+            <!-- Команда волонтерів -->
+            <section class="volunteers-section">
+
+                <div class="volunteers-title">
+                    <h2>♧ Команда волонтерів</h2>
+                    <button type="button">Додати волонтера</button>
+                </div>
+
+                <!-- Форма пошуку та фільтрів -->
+                <form class="volunteers-form">
+
+                    <div class="form-group">
+                        <label for="volunteer-search">Пошук волонтерів</label>
+                        <input
+                            type="text"
+                            id="volunteer-search"
+                            name="search"
+                            placeholder="Ім’я, пошта або телефон"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="volunteer-skills">Навички</label>
+                        <select id="volunteer-skills" name="skills">
+                            <option value="">Усі навички</option>
+                            <option value="organization">Організація подій</option>
+                            <option value="communication">Комунікації</option>
+                            <option value="logistics">Логістика</option>
+                            <option value="first-aid">Перша допомога</option>
+                            <option value="children">Робота з дітьми</option>
+                            <option value="animals">Догляд за тваринами</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="volunteer-status">Статус</label>
+                        <select id="volunteer-status" name="status">
+                            <option value="">Усі статуси</option>
+                            <option value="active">Активний</option>
+                            <option value="inactive">Неактивний</option>
+                        </select>
+                    </div>
+
+                </form>
+
+                <!-- Кількість волонтерів -->
+                <p class="volunteers-count">Знайдено: 48 з 48</p>
+
+                <!-- Список волонтерів -->
+                <div class="volunteers-grid">
+
+                    <article class="volunteer-card">
+                        <div class="volunteer-avatar">ОК</div>
+                        <div class="volunteer-info">
+                            <strong>Олена Коваль</strong>
+                            <p>olena.koval@volunteerhub.example</p>
+                            <p>+380 00 000 0001</p>
+                            <p>Організація подій, Комунікації</p>
+                        </div>
+                        <span class="volunteer-status">Активний</span>
+                    </article>
+
+                    <article class="volunteer-card">
+                        <div class="volunteer-avatar">АБ</div>
+                        <div class="volunteer-info">
+                            <strong>Андрій Бондар</strong>
+                            <p>andrii.bondar@volunteerhub.example</p>
+                            <p>+380 00 000 0002</p>
+                            <p>Логістика, Перша допомога</p>
+                        </div>
+                        <span class="volunteer-status">Активний</span>
+                    </article>
+
+                    <article class="volunteer-card">
+                        <div class="volunteer-avatar">МШ</div>
+                        <div class="volunteer-info">
+                            <strong>Марія Шевченко</strong>
+                            <p>mariia.shevchenko@volunteerhub.example</p>
+                            <p>+380 00 000 0003</p>
+                            <p>Комунікації, Робота з дітьми</p>
+                        </div>
+                        <span class="volunteer-status">Активний</span>
+                    </article>
+
+                    <article class="volunteer-card">
+                        <div class="volunteer-avatar">ІМ</div>
+                        <div class="volunteer-info">
+                            <strong>Ірина Мельник</strong>
+                            <p>iryna.melnyk@volunteerhub.example</p>
+                            <p>+380 00 000 0004</p>
+                            <p>Перша допомога, Догляд за тваринами</p>
+                        </div>
+                        <span class="volunteer-status">Активний</span>
+                    </article>
+
+                    <article class="volunteer-card">
+                        <div class="volunteer-avatar">ДТ</div>
+                        <div class="volunteer-info">
+                            <strong>Дмитро Ткаченко</strong>
+                            <p>uchasnyk.5@volunteerhub.example</p>
+                            <p>+380 00 000 0005</p>
+                            <p>Робота з дітьми, Організація подій</p>
+                        </div>
+                        <span class="volunteer-status">Активний</span>
+                    </article>
+
+                    <article class="volunteer-card">
+                        <div class="volunteer-avatar">СЛ</div>
+                        <div class="volunteer-info">
+                            <strong>Софія Лисенко</strong>
+                            <p>uchasnyk.6@volunteerhub.example</p>
+                            <p>+380 00 000 0006</p>
+                            <p>Догляд за тваринами, Логістика</p>
+                        </div>
+                        <span class="volunteer-status">Активний</span>
+                    </article>
+
+                    <article class="volunteer-card">
+                        <div class="volunteer-avatar">МК</div>
+                        <div class="volunteer-info">
+                            <strong>Максим Кравчук</strong>
+                            <p>uchasnyk.7@volunteerhub.example</p>
+                            <p>+380 00 000 0007</p>
+                            <p>Організація подій, Комунікації</p>
+                        </div>
+                        <span class="volunteer-status">Активний</span>
+                    </article>
+
+                    <article class="volunteer-card">
+                        <div class="volunteer-avatar">АР</div>
+                        <div class="volunteer-info">
+                            <strong>Анна Романюк</strong>
+                            <p>uchasnyk.8@volunteerhub.example</p>
+                            <p>+380 00 000 0008</p>
+                            <p>Логістика, Перша допомога</p>
+                        </div>
+                        <span class="volunteer-status">Активний</span>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

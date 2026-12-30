@@ -212,3 +212,274 @@ body {
         grid-template-columns: 1fr;
     }
 }
+/* Найближчі заходи */
+.dashboard-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.dashboard-card li {
+    padding: 12px 0;
+    border-bottom: 1px solid #E9DDF7;
+}
+
+.dashboard-card li:last-child {
+    border-bottom: none;
+}
+
+.dashboard-card li strong {
+    display: block;
+    color: #493568;
+    margin-bottom: 5px;
+}
+
+.dashboard-card li p {
+    color: #777;
+    font-size: 14px;
+}
+
+.dashboard-card a {
+    color: #42AFA9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.dashboard-card a:hover {
+    text-decoration: underline;
+}/* Таблиця активності організації */
+.dashboard-card table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.dashboard-card th {
+    background-color: #E9DDF7;
+    color: #493568;
+    padding: 10px;
+    text-align: left;
+}
+
+.dashboard-card td {
+    padding: 10px;
+    border-bottom: 1px solid #E9DDF7;
+    color: #493568;
+}
+
+.dashboard-card tr:last-child td {
+    border-bottom: none;
+}
+/* Зображення в останніх новинах */
+.news-image {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 12px 0;
+    display: block;
+}
+/* Список моїх завдань */
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.task-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #E9DDF7;
+}
+
+.task-list li:last-child {
+    border-bottom: none;
+}
+
+.task-list label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.task-list input[type="checkbox"] {
+    margin-top: 4px;
+    accent-color: #42AFA9;
+}
+
+.task-list strong {
+    display: block;
+    color: #493568;
+    margin-bottom: 5px;
+}
+
+.task-list small {
+    color: #777;
+    font-size: 13px;
+}
+
+/* Сторінка волонтерів */
+
+.volunteers-header {
+    margin-bottom: 20px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #493568;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.volunteers-header h1 {
+    color: #493568;
+    font-size: 28px;
+}
+
+.volunteers-section {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 2px 10px rgba(73, 53, 104, 0.08);
+}
+
+.volunteers-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.volunteers-title h2 {
+    color: #493568;
+    font-size: 18px;
+}
+
+.volunteers-title button {
+    background-color: #493568;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.volunteers-form {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    color: #493568;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DDD5E8;
+    border-radius: 10px;
+    background-color: #F8F5FC;
+    color: #493568;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.volunteers-count {
+    color: #777;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.volunteers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.volunteer-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background-color: #F8F5FC;
+    border-radius: 12px;
+}
+
+.volunteer-avatar {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E9DDF7;
+    color: #493568;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.volunteer-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.volunteer-info strong {
+    display: block;
+    color: #493568;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.volunteer-info p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.volunteer-status {
+    background-color: #DDF5F2;
+    color: #367D78;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Адаптація сторінки волонтерів */
+@media (max-width: 1000px) {
+    .volunteers-form {
+        grid-template-columns: 1fr;
+    }
+
+    .volunteers-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .volunteers-title {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    .volunteer-card {
+        flex-wrap: wrap;
+    }
+}
+
